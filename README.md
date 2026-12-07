@@ -63,7 +63,7 @@ These three are part of **AgentKit Duo**, which adds nine more
 `dependency-upgrade`, `docs-sync`, `release-notes`, and `agent-handoff` for
 passing work between Claude Code and Codex through a `HANDOFF.md`), a shared
 `AGENTS.md` both tools read, one-command installers, and a PDF quickstart:
-[AgentKit Duo]({{GUMROAD_URL}}).
+[AgentKit Duo](https://nsener.gumroad.com/l/agentkit-duo).
 
 ## License
 
