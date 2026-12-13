@@ -76,7 +76,9 @@ Body rules:
 - Do not list files or restate the diff line by line.
 - No marketing words, no "This commit...".
 
-### 5. Commit
+### 5. Commit only if requested
+
+For a message-only request, return the draft without changing the index or creating a commit.
 
 ```bash
 git commit -F - <<'EOF'

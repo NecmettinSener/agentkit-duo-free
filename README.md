@@ -1,7 +1,9 @@
 # agentkit-duo-free
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) · [Changelog](CHANGELOG.md)
+
 **Three Agent Skills that load in both Claude Code and OpenAI Codex, from the same `SKILL.md` files.**
-Copy one folder per tool and you're done. There's no plugin runtime, no MCP server, and nothing hosted.
+Copy one folder per tool, or install it as a Claude Code plugin. No MCP server, nothing hosted.
 
 | Skill | Use it when | What the agent has to deliver before it says "done" |
 |---|---|---|
@@ -63,8 +65,6 @@ Commit the staged changes.
 
 You can also name the skill directly: `/commit-message` in Claude Code, `$commit-message` in Codex, or `/skills` in either tool.
 
-<!-- Uncomment only after .claude-plugin/plugin.json + marketplace.json are committed and `claude plugin validate --strict .` passes:
-
 ### Or install as a Claude Code plugin
 
 ```text
@@ -73,7 +73,7 @@ You can also name the skill directly: `/commit-message` in Claude Code, `$commit
 ```
 
 Plugin skills are namespaced, e.g. `/agentkit-duo-free:commit-message`.
--->
+
 
 ## Using both tools on one repo?
 
@@ -93,6 +93,10 @@ If you want the rest of the workflow without writing it yourself, **[AgentKit Du
 - `install.sh` / `install.ps1` (user or project scope, `--dry-run`, `--uninstall`, idempotent), plus a 3-page PDF quickstart
 
 The three skills here stay free and MIT-licensed either way.
+
+## Feedback
+
+Something behaves differently in Claude Code and Codex, or a skill misses a case? [Open a feedback issue](https://github.com/NecmettinSener/agentkit-duo-free/issues/new?template=feedback.md) with the tool, its version and a minimal example. Pull requests: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

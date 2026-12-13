@@ -94,7 +94,7 @@ Keep it under ~120 lines. A map, not a novel.
 ## Failure modes
 
 - **Monorepo**: map the workspace list first, then onboard only the package the task touches.
-- **Install needs secrets or services**: record which, skip the step, mark Commands ❌ with reason.
+- **Command blocked or not permitted**: record `not run` and the reason. Reserve ❌ for an observed failure. If no build or test could run, hand off the map as partial.
 - **Huge repo (>20k files)**: restrict steps 1 and 6 to the relevant subtree.
 - **Generated/vendored code** inflating counts: exclude `vendor/`, `dist/`, `build/`, `node_modules/`, `*.min.js`.
 - **Docs contradict code**: trust code, list the contradiction under Risks.

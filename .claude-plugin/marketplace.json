@@ -1,0 +1,14 @@
+{
+  "name": "agentkit-duo",
+  "owner": {
+    "name": "Necmettin Şener"
+  },
+  "description": "Free Agent Skills by Necmettin Şener that work in both Claude Code and OpenAI Codex.",
+  "plugins": [
+    {
+      "name": "agentkit-duo-free",
+      "source": "./",
+      "description": "Skills for codebase onboarding, systematic debugging, and commit messages."
+    }
+  ]
+}

@@ -13,7 +13,7 @@ the failure. The second is fixing the symptom. This procedure prevents both.
 - **No fix without a reproduction.** If you cannot reproduce, your job is to get a reproduction, not to guess.
 - **One hypothesis at a time.** Change one variable, observe, record.
 - **Keep a log.** Append each step to `DEBUG-LOG.md` (or the chat) as `hypothesis → experiment → result`. It prevents loops and is the handoff if you run out of context.
-- **Revert failed experiments.** Diagnostic edits that did not confirm a hypothesis are removed before the next one (`git stash` / `git checkout -- <file>`).
+- **Revert only your diagnostic edits.** Check the diff and undo your own hunks; do not stash or discard someone else's uncommitted changes.
 - Three failed hypotheses in a row → stop, re-read the evidence, widen the search (step 2).
 
 ## 1. Reproduce
@@ -80,7 +80,7 @@ Common root-cause classes to check deliberately:
 ## 5. Regression test
 
 - Turn the reproduction into a permanent test named after the behavior (`test_discount_not_applied_twice_with_coupon_and_promo`).
-- Prove it: the test **fails on the old code** and **passes on the fix**. (`git stash` the fix, run, unstash, run.)
+- Prove it: the test **fails on the old code** and **passes on the fix**. Keep the test present in both runs; use an isolated worktree if your checkout has unrelated edits.
 - Run the surrounding suite to catch collateral damage.
 - Search for siblings of the same bug: `git grep -n '<pattern that caused it>'`.
 
